@@ -656,13 +656,29 @@ video::-webkit-media-controls-panel {
 </iframe> -->
   <!-- src="https://www.youtube.com/embed/xGWOuck881Y?autoplay=1&mute=1&playsinline=1&modestbranding=1&rel=0" -->
   <!-- src="https://www.youtube.com/embed/WDd98ZNva0g?autoplay=1&mute=1&playsinline=1&modestbranding=1&rel=0" -->
-  <h2 class="title is-3 has-text-centered" style="font-size: 25px; margin: 0 0 8px 0;">Overview Video</h2>
+  <!-- <h2 class="title is-3 has-text-centered" style="font-size: 25px; margin: 0 0 8px 0;">Overview Video</h2>
   <iframe 
   width="93.8%" 
   height="315"
   src="https://www.youtube.com/embed/-njb0SWoaEY?autoplay=1&mute=1&playsinline=1&modestbranding=1&rel=0"
   frameborder="0"
   allow="autoplay; encrypted-media"
+  allowfullscreen
+  style="display: block; margin: 0 0 0 50px;">
+</iframe> -->
+<h2 class="title is-3 has-text-centered"
+    style="font-size: 25px; margin: 0 0 8px 0;">
+  Overview Video
+</h2>
+
+<iframe
+  width="93.8%"
+  height="315"
+  src="https://www.youtube-nocookie.com/embed/-njb0SWoaEY?playsinline=1&rel=0"
+  title="SOLE-R1 Overview Video"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
   allowfullscreen
   style="display: block; margin: 0 0 0 50px;">
 </iframe>
@@ -1472,7 +1488,7 @@ We find that our data synthesis and training recipe follows a scaling law driven
     <section class="section" id="BibTeX">
       <div class="container is-max-desktop content">
         <h2 class="title has-text-centered">BibTeX</h2>
-        <pre style="width: 100%;"><code>@article{schroeder2026soler1,
+        <!-- <pre style="width: 100%;"><code>@article{schroeder2026soler1,
   title         = {SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning},
   author        = {Schroeder, Philip and Weng, Thomas and Schmeckpeper, Karl and Rosen, Eric and Hart, Stephen and Biza, Ondrej},
   journal       = {arXiv preprint arXiv:2603.28730},
@@ -1482,7 +1498,22 @@ We find that our data synthesis and training recipe follows a scaling law driven
   primaryClass  = {cs.RO},
   doi           = {10.48550/arXiv.2603.28730},
   url           = {https://arxiv.org/abs/2603.28730}
+}</code></pre> -->
+
+        <pre style="width: 100%;"><code>@article{schroeder2026soler1,
+  title         = {SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning},
+  author        = {Schroeder, Philip and Weng, Thomas and Schmeckpeper, Karl and Rosen, Eric and Hart, Stephen and Biza, Ondrej},
+    booktitle = {39th Conference on Neural Information Processing Systems},
+    year      = {2025}
 }</code></pre>
+
+
+@inproceedings{schroeder2025rover,
+    author    = {Schroeder, Philip and Biza, Ondrej and Weng, Thomas and Luo, Hongyin and Glass, James},
+    title     = {ROVER: Recursive Reasoning Over Videos with Vision-Language Models for Embodied Tasks},
+    booktitle = {39th Conference on Neural Information Processing Systems},
+    year      = {2025}
+}
         <div class="has-text-left mt-2">
           <button class="button is-small is-light" onclick="navigator.clipboard.writeText(document.querySelector('#BibTeX pre code').textContent)">
             <span class="icon is-small">
