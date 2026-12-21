@@ -19,9 +19,6 @@
       content="https://generative-value-learning.github.io/static/images/icv/method.png"
     /> -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- <title>
-      SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot RL
-    </title> -->
    <title>
       SOLE-R1
     </title>
@@ -266,27 +263,6 @@ video::-webkit-media-controls-panel {
   filter: invert(1) hue-rotate(180deg);
 }
 
-/* video {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-}
-
-video {
-  -webkit-transform: translateZ(0);
-}
-video {
-  transform: scale(1.01);
-}
-
-video {
-  background: #000;
-}
-
-video::-webkit-media-controls-panel {
-  background: black;
-} */
 
  video::-webkit-media-controls-panel {
   background-image: none !important;
@@ -337,10 +313,7 @@ video::-webkit-media-controls-panel {
         <div class="container is-max-desktop">
           <div class="columns is-centered">
             <div class="column has-text-centered" style="max-width: 100%;">
-              <!-- <h1 class="title is-1 publication-title" style="max-width: 100%;">
-                SOLE-R1: Video-Language Reasoning as the Sole Reward 
-                for On-Robot Reinforcement Learning
-              </h1> -->
+
               <h1 class="title is-1 publication-title" style="max-width: 100%; font-size: 40px;">
               SOLE-R1: Video-Language Reasoning as the <br>
               Sole Reward for On-Robot RL
@@ -439,80 +412,7 @@ video::-webkit-media-controls-panel {
                       <span>Data</span>
                     </a>
                   </span>
-                  <!-- <br>
-                <span class="link-block">
-                    <a
-                    href="https://huggingface.co/datasets/Philip-MIT/sole_training_data"
-                      target="_blank"
-                      class="external-link button is-normal is-rounded is-dark"
-                    >
-                      <span class="icon">
-                        <i class="fas fa-x-twitter"></i>
-                      </span>
-                      <span>Data</span>
-                    </a>
-                  </span> -->
-                 <!-- <span class="link-block">
-                    <a target="_blank" href="https://sole-r1.github.io/"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                            <i class="fab fa-youtube"></i>
-                        </span>
-                        <span>Video Demos</span>
-                    </a>
-                </span> -->
-                  <!-- <span class="link-block">
-                    <a
-                    href="https://huggingface.co/your-model"
-                    class="external-link button is-normal is-rounded is-dark"
-                  >
-                    <span class="icon">
-                      <img
-                        src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
-                        alt="Hugging Face"
-                        style="height: 1.2em; vertical-align: middle;"
-                      />
-                    </span>
-                    <span>Data</span>
-                  </a>
-                  </span> -->
-                  <!-- <span class="link-block">
-                    <a
-                      href="#online-demo"
-                      class="external-link button is-normal is-rounded is-dark"
-                    >
-                      <span class="icon">
-                        <i class="fas fa-robot"></i>
-                      </span>
-                      <span>Online Demo</span>
-                    </a>
-                  </span> -->
-                  <!-- <span class="link-block">
-                    <div class="audio-controls">
-                      <a
-                        id="audio-button"
-                        class="external-link button is-normal is-rounded is-dark audio-button"
-                      >
-                        <div class="audio-progress">
-                          <div class="audio-progress-fill" style="width: 0%"></div>
-                        </div>
-                        <span class="icon">
-                          <i class="fas fa-headphones"></i>
-                        </span>
-                        <span>Listen to this paper</span>
-                      </a>
-                      <a
-                        id="audio-play-button" 
-                        class="external-link button is-normal is-rounded is-dark"
-                        style="display: none;"
-                      >
-                        <span class="icon">
-                          <i class="fas fa-play"></i>
-                          <i class="fas fa-pause" style="display: none;"></i>
-                        </span>
-                      </a>
-                    </div>
-                  </span> -->
+
                 </div>
               </div>
             </div>
@@ -531,64 +431,9 @@ video::-webkit-media-controls-panel {
 
 
     <section id="json-frame-viewer" class="container">
-        <!-- <h2 class="title is-3 has-text-centered">Interactive Visualization of ROVER Reasoning</h2> -->
-        <!-- <p class="has-text-centered">Select below to see ROVER versus <a href="https://generative-value-learning.github.io/" target="_blank">GVL</a> Zero-Shot progress prediction and frame-level reasoning on videos from succcessful and unsuccessful trajectories across single-stage and multi-stage tasks.  -->
-            <!-- For the tasks from simulation, the videos are separated into levels based on the amount of the task completed during the video. The amount of non-expert behavior in the video increases as the level decreases. The highest-level trajectories for each task show full task completion with near-expert behavior. The level 1 trajectories do not achieve any part of the task. -->
-          <!-- The task progress values generated by ROVER and GVL are shown in yellow and blue, respectively. The ground-truth progress values are shown in gray.  -->
-            <!-- Explore task completion predictions and frame-by-frame reasoning across diverse robotic manipulation tasks. -->
-        <!-- </p> -->
 
-        <!-- <h3>Example videos showing ROVER frame-level reasoning and task progress prediction.</h3>
-        <h4 style="font-weight: normal">The baseline method is the best existing in-context learning framework for video reasoning in embodied settings, <a href="https://generative-value-learning.github.io" target="_blank">GVL (https://generative-value-learning.github.io)</a>.</h4>
-        <h4 style="font-weight: normal">There are a total of 142 example videos across 27 tasks. The videos are separated into levels based on the amount of the task completed during the video. The amount of non-expert behavior in the video increases as the level decreases. The highest-level trajectories for each task show full task completion with near-expert behavior. The level 1 trajectories do not achieve any part of the task.
-          The task progress values generated by ROVER and GVL are shown in yellow and blue, respectively. The ground-truth progress values are shown in gray. 
-          <br><br>
-          The performance metrics for the task progress prediction include the Pearson correlation coefficient (higher is better) and the L2 distance (lower is better) between the ground-truth progress values and the progress values generated by each method (ROVER vs GVL). These metrics are shown as "Corr." and "Dist." on the right in each video.
-        </h4> -->
-        <!-- <br> -->
-        <!-- <label for="task-select" style="font-size: 1em;">Select task/dataset:</label> -->
-          <!-- <select id="task-select" style="font-size: 1em;" onchange="updateLevelOptions(); filterVideos();"> -->
-  
-          <!-- <option value="All">All</option> -->
-          <!-- <option value="PnPCounterToCab">PnPCounterToCab</option> -->
-          <!-- <option value="PnPCounterToMicrowave">PnPCounterToMicrowave</option> -->
-          <!-- <option value="PnPCounterToSink">PnPCounterToSink</option> -->
-        <!-- </select> -->
-  
-        <!-- <label for="lev-select" style="font-size: 1em;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Select trajectory level:</label> -->
-        <!-- <select id="lev-select"  style="font-size: 1em;" onchange="filterVideos()"> -->
-          <!-- <option value="lev3">lev3</option> -->
-          <!-- <option value="All">All</option> -->
-          <!-- <option value="lev7">All</option> -->
-        <!-- </select> -->
-
-        <!-- <video src="sole_draft7_v3_record.mp4" controls autoplay muted playsinline></video> -->
-         <!-- <img src="sole_draft5_clip.gif" class="center-align" alt="Animation" > -->
-          <!-- <iframe 
-  width="93.8%" 
-  height="315"
-  src="https://www.youtube.com/embed/-ig-p_uUi8Q?autoplay=1&mute=1&playsinline=1&modestbranding=1&rel=0"
-  frameborder="0"
-  allow="autoplay; encrypted-media"
-  allowfullscreen
-  style="display: block; margin: 0 0 0 50px;">
-</iframe> -->
-  <!-- src="https://www.youtube.com/embed/xGWOuck881Y?autoplay=1&mute=1&playsinline=1&modestbranding=1&rel=0" -->
-  <!-- src="https://www.youtube.com/embed/WDd98ZNva0g?autoplay=1&mute=1&playsinline=1&modestbranding=1&rel=0" -->
   <h2 class="title is-3 has-text-centered" style="font-size: 25px; margin: 0 0 8px 0;">Overview Video</h2>
-  <!-- <iframe 
-  width="93.8%" 
-  height="315"
-  src="https://www.youtube.com/embed/-njb0SWoaEY?autoplay=1&mute=1&playsinline=1&modestbranding=1&rel=0"
-  frameborder="0"
-  allow="autoplay; encrypted-media"
-  allowfullscreen
-  style="display: block; margin: 0 0 0 50px;">
-</iframe> -->
-<!-- <iframe width="93.8%"  height="315" 
-src="https://www.youtube.com/embed/-njb0SWoaEY?si=EIxyrgJNIaXpmlkO" 
-title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+
 <iframe
   width="93.8%"
   height="315"
@@ -604,13 +449,7 @@ referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
 </iframe>
 
 
-<!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/WDd98ZNva0g?si=h4kk2WLIVAfK2VNe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
-
-
-
-<!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/-ig-p_uUi8Q?si=xGvs4ZbIkPbVgUjI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
-<!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/xGWOuck881Y?si=OXgS6OER3zm3UcEG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
-        <br><br>
+      <br><br>
 
     <section class="section" id="video-demos">
         <div class="container is-max-desktop">
@@ -693,28 +532,7 @@ referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
   });
     
     
-    // // Optionally add an "All" option at the top
-    // const allOption = document.createElement("option");
-    // // allOption.value = "All";
-    // // allOption.textContent = "All";
-    // // allOption.value = "PnPCounterToMicrowave";
-    // // allOption.textContent = "PnPCounterToMicrowave";
-    // allOption.value = "PnPCounterToSink";
-    // allOption.textContent = "PnPCounterToSink";
-    // taskSelect.appendChild(allOption);
-    
-    // // Then add the tasks in the specified order, avoiding duplicates
-    // const added = new Set();
-    
-    // taskList.forEach(task => {
-    //   if (taskSet.has(task) && !added.has(task)) {
-    //     const option = document.createElement("option");
-    //     option.value = task;
-    //     option.textContent = task;
-    //     taskSelect.appendChild(option);
-    //     added.add(task);
-    //   }
-    // });
+
     
         [...levSet].sort((a, b) => parseInt(a.replace('lev', '')) - parseInt(b.replace('lev', ''))).forEach(lev => {
           const option = document.createElement("option");
@@ -724,62 +542,6 @@ referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
         });
     
     
-    //     function filterVideos() {
-    //   const selectedTask = taskSelect.value;
-    // //   const selectedLev = levSelect.value;
-    //   const selectedLev = levSelect.value.split(' ')[0]; // get part before the first space
-    //   const container = document.getElementById("video-container");
-    //   container.innerHTML = "";
-    
-    //   const filtered = videoFiles.filter(file => {
-    //     const taskMatch = file.includes(`${selectedTask}_demo`) || selectedTask === "All";
-    //     const levMatch = file.includes(selectedLev) || selectedLev === "All";
-    //     return taskMatch && levMatch;
-    //   });
-    
-    //   filtered
-    //   .sort((a, b) => {
-    //     const levA = parseInt((a.match(/lev(\d+)/) || [])[1]) || 0;
-    //     const levB = parseInt((b.match(/lev(\d+)/) || [])[1]) || 0;
-    //     return levB - levA; // Sort descending
-    //   })
-    //   .forEach(file => {
-    //     const wrapper = document.createElement("div");
-    
-    //     const description = videoDescriptions[file] || "No description available.";
-    //     const descriptionElement = document.createElement("p");
-    //     let formattedDescription = description.charAt(0).toUpperCase() + description.slice(1);
-    //     if (!formattedDescription.endsWith(".")) {
-    //       formattedDescription += ".";
-    //     }
-    //     descriptionElement.textContent = `Task description: "${formattedDescription}"`;
-    //     descriptionElement.style.fontSize = "1.2em";
-    //     descriptionElement.style.marginTop = "0.2em";
-    //     // descriptionElement.style.marginTop = "0.6em";
-    //     // descriptionElement.style.marginBottom = "-0.9em";
-    
-    //     const levMatch = file.match(/lev(\d+)/);
-    //     const levelText = levMatch ? `Trajectory level: lev${levMatch[1]}` : "Video level: Unknown";
-    //     const levelElement = document.createElement("p");
-    //     levelElement.textContent = levelText;
-    //     levelElement.style.fontSize = "1.2em";
-    //     // levelElement.style.marginBottom = "-0.3em";
-    
-    //     const videoElement = document.createElement("video");
-    //     videoElement.controls = true;
-    //     videoElement.width = 1200;
-    //     const sourceElement = document.createElement("source");
-    //     // sourceElement.src = file;
-    //     sourceElement.src = `final_web4/${file}`
-    //     sourceElement.type = "video/mp4";
-    //     videoElement.appendChild(sourceElement);
-    
-    //     wrapper.appendChild(descriptionElement);
-    //     wrapper.appendChild(levelElement);
-    //     wrapper.appendChild(videoElement);
-    //     container.appendChild(wrapper);
-    //   });
-    // }
 
     function filterVideos() {
   const selectedTask = taskSelect.value;
@@ -875,32 +637,6 @@ referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
     }
     
     
-//     function updateLevelOptions() {
-//   const selectedTask = taskSelect.value;
-//   const levels = levelsByTask[selectedTask] || [];
-
-//   // Clear existing level options
-//   levSelect.innerHTML = '';
-
-//   // Add "All" option
-//   const allOption = document.createElement("option");
-//   allOption.value = "All";
-//   allOption.textContent = "All";
-//   levSelect.appendChild(allOption);
-
-//   // Add task-specific levels
-//   levels.forEach(lev => {
-//     const option = document.createElement("option");
-//     option.value = lev;
-//     option.textContent = lev;
-//     levSelect.appendChild(option);
-//   });
-
-//   // Select the maximum level by default (last one in the array)
-//   if (levels.length > 0) {
-//     levSelect.value = levels[levels.length - 1];
-//   }
-// }
 
 function updateLevelOptions() {
   const selectedTask = taskSelect.value;
@@ -972,9 +708,6 @@ function updateLevelOptions() {
 
 
     <section id="json-frame-viewer" class="container">
-    <!-- <h2 class="title is-3 has-text-centered">Interactive Illustration</h2> -->
-    <!-- <p class="has-text-centered">ROVER versus <a href="https://generative-value-learning.github.io/" target="_blank">GVL</a> Zero-Shot progress prediction results on video trajectories from succcessful and unsuccessful trajectories across 27 single-stage and multi-stage tasks.  -->
-      <!-- Explore task completion predictions and frame-by-frame reasoning across diverse robotic manipulation tasks.</p> -->
     <head>
         <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
         <style>
@@ -1121,23 +854,7 @@ function updateLevelOptions() {
             </div>
         </div>
 
-  <!-- <script>
-  function isSafari() {
-    const ua = navigator.userAgent;
-    return /^((?!chrome|android).)*safari/i.test(ua);
-  }
 
-  document.addEventListener("DOMContentLoaded", function () {
-    const img = document.getElementById("method-visual");
-    if (!img) return;
-
-    if (isSafari()) {
-      img.src = "./static/fig1_final.png";
-    } else {
-      img.src = "./static/rover_gif3_v3.gif";
-    }
-  });
-</script> -->
     </body>
   </section>
 
@@ -1203,9 +920,6 @@ the links above.
             </div>
 
             <div class="content has-text-centered">
-                <!-- <img src="./static/rover_gif3_v2.gif"  /> -->
-                <!-- <img src="./static/rover_gif3_v3.gif"  /> -->
-                 <!-- <img id="method-visual" src="./static/rover_gif3_v3.gif" /> -->
             <img
                 src="./paper_figs/fig1_v3.png"
                 class="inline-figure-six"
@@ -1285,16 +999,7 @@ Unlike prior work that (i) learns from ground-truth rewards and/or (ii) tunes re
 and <b>Gemini Robotics-ER 1.5</b>. We also include the strongest existing special-purpose reward models: <b>LIV</b>, <b>ReWiND</b>, <b>VLAC</b>, <b>TOPReward</b>, <b>RoboReward</b>,
 <b>Robometer</b>, and <b>LRM</b>. 
    
-                <!-- <br><br>
-                <p>
-                    We also test ROVER on previous benchmarks based on diverse real-world OpenX Embodiment videos.
-                </p> -->
-
-                <!-- Through extensive benchmark, we found our proposed framework can
-                significantly enhance the ability of visual language models in
-                performing different types of spatial reasoning like humans, as
-                well as unlocking novel downstream applications such as
-                robotics. -->
+      
               </p>
             </div>
             <br>
@@ -1309,7 +1014,6 @@ and <b>Gemini Robotics-ER 1.5</b>. We also include the strongest existing specia
             </div>
             <h3 class="title is-4">1) SOLE-R1 enables zero-shot online RL from scratch</h3>
             <p>
-                <!-- ROVER shows higher correlation with ground-truth task progress estimates. -->
                 SOLE-R1 achieves at least 50% success on 24 tasks, substantially outperforming all baselines (Figure 3). The strongest baselines include GPT-5 and Gemini, but they reach 50% success on only 7 and 5 tasks, respectively. 
 The non-reasoning
 models achieve near-zero success on all tasks, with the exception of Meta-World tasks, where
@@ -1347,9 +1051,6 @@ We use the perceived-vs-true success plot (Figure 4) to separate failures into t
 General-purpose VLM reasoning models (GPT-5 and Gemini) predominantly fail via reward hacking: online RL discovers behaviors that elicit inflated progress predictions without completing the task. 
 We show an example of reward hacking with picking up the cube in Figure 4 (and an extended set of examples in Figure 7 in the paper). 
 SOLE-R1 failures more often fall into the signal-limited failure type, suggesting the model typically recognizes non-success but can still provide rewards that are too flat/noisy to bootstrap exploration within the episode budget.
-<!-- <br><br>
-Qualitative review of rollouts highlights three recurring SOLE-R1 error modes: (1) temporal under-detection of brief events (contact, latch release, button actuation, insertion “click”), especially when they occur between reward-query steps or under occlusion; (2) ambiguous object state
-in clutter/partial views (uncertain grasp, insertion, or seating), where conservative progress reduces hacking but weakens stepping-stone reinforcement; and (3) occasional goal-consistent appearance shortcuts (e.g., proximity/alignment scored as partial progress without completion), typically saturating at moderate progress instead of full completion. -->
 
             </p>
             </div>
@@ -1406,17 +1107,6 @@ We find that our data synthesis and training recipe follows a scaling law driven
     <section class="section" id="BibTeX">
       <div class="container is-max-desktop content">
         <h2 class="title has-text-centered">BibTeX</h2>
-        <!-- <pre style="width: 100%;"><code>@article{schroeder2026soler1,
-  title         = {SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning},
-  author        = {Schroeder, Philip and Weng, Thomas and Schmeckpeper, Karl and Rosen, Eric and Hart, Stephen and Biza, Ondrej},
-  journal       = {arXiv preprint arXiv:2603.28730},
-  year          = {2026},
-  eprint        = {2603.28730},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.RO},
-  doi           = {10.48550/arXiv.2603.28730},
-  url           = {https://arxiv.org/abs/2603.28730}
-}</code></pre> -->
 
         <pre style="width: 100%;"><code>@article{schroeder2026soler1,
   title         = {SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning},
@@ -1426,12 +1116,7 @@ We find that our data synthesis and training recipe follows a scaling law driven
 }</code></pre>
 
 
-@inproceedings{schroeder2025rover,
-    author    = {Schroeder, Philip and Biza, Ondrej and Weng, Thomas and Luo, Hongyin and Glass, James},
-    title     = {ROVER: Recursive Reasoning Over Videos with Vision-Language Models for Embodied Tasks},
-    booktitle = {39th Conference on Neural Information Processing Systems},
-    year      = {2025}
-}
+
         <div class="has-text-left mt-2">
           <button class="button is-small is-light" onclick="navigator.clipboard.writeText(document.querySelector('#BibTeX pre code').textContent)">
             <span class="icon is-small">
@@ -1443,34 +1128,5 @@ We find that our data synthesis and training recipe follows a scaling law driven
     </section>
     
 
-    <!-- <div class="hr"></div>
-    <section class="section" id="BibTeX">
-      <div class="container is-max-desktop content">
-        <h2 class="title has-text-centered">BibTeX</h2>
-        <pre style="width: 100%;"><code>@inproceedings{schroeder2025rover,
-    author    = {Schroeder, Philip and Biza, Ondrej and Weng, Thomas and Luo, Hongyin and Glass, James},
-    title     = {ROVER: Recursive Reasoning Over Videos with Vision-Language Models for Embodied Tasks},
-    booktitle = {39th Conference on Neural Information Processing Systems},
-    year      = {2025}
-}</code></pre>
-        <div class="has-text-left mt-2">
-          <button class="button is-small is-light" onclick="navigator.clipboard.writeText(document.querySelector('#BibTeX pre code').textContent)">
-            <span class="icon is-small">
-              <i class="fas fa-copy"></i>
-            </span>
-          </button>
-        </div>
-      </div>
-    </section> -->
-
-    <!-- <footer class="footer">
-      <div class="container is-max-desktop">
-        <div class="content has-text-centered">
-          <p>
-            <span>©</span> Google DeepMind 2024
-          </p>
-        </div>
-      </div>
-    </footer> -->
   </body>
 </html>
